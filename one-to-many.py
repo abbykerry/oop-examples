@@ -96,7 +96,7 @@ class Student:
         self.name = name
         self.age = age
         self._teacher = None  # Protected attribute 
-        Student.all_students.append(self)
+        Student.all_students.append(self) #this line adds the newly created student instance to the all_students list, allowing us to keep track of all students in the system. This is useful for methods that need to access all student instances, such as the students method in the Teacher class that returns a list of students assigned to a specific teacher.
 
     @property #this is a property decorator that allows us to access the teacher attribute of the student object. 
     #It returns the value of the _teacher attribute, which is the teacher assigned to the student.
